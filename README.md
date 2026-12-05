@@ -183,6 +183,14 @@ own limits, not a network's: about 680 MB a second in each direction on a 1.2 GB
 memory flat at roughly 150 MB while sending and 370 MB while fetching, whatever the file
 size. On a real connection the connection is the limit.
 
+## Security
+
+How the encryption works and what the server can see is described in the
+[tessil-web README](https://github.com/tessil-app/tessil-web#security-model) and on
+[tessil.app/security](https://tessil.app/security). The tool runs code you installed, not
+code served to a browser on each visit, so it does not depend on the website's pages being
+unaltered. Report a vulnerability: [SECURITY.md](SECURITY.md).
+
 ## Licence
 
 AGPL-3.0, like the rest of Tessil.
